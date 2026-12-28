@@ -1,5 +1,5 @@
 # Data Science Projects
-Internship project completed at Incodevision.
+Internship project completed at IncodeVision.
 
 Task 1 - Data Cleaning
 Task 2 - Exploratory Data Analysis
